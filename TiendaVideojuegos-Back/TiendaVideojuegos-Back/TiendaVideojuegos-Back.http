@@ -1,0 +1,6 @@
+@TiendaVideojuegos_Back_HostAddress = http://localhost:5056
+
+GET {{TiendaVideojuegos_Back_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

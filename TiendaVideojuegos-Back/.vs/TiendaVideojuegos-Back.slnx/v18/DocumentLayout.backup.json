@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|c:\\users\\dinok\\desktop\\universidad\\noveno cuatri\\desarrollo menapeiton\\tiendavideojuegos-back\\tiendavideojuegos-back\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|solutionrelative:tiendavideojuegos-back\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|c:\\users\\dinok\\desktop\\universidad\\noveno cuatri\\desarrollo menapeiton\\tiendavideojuegos-back\\tiendavideojuegos-back\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|solutionrelative:tiendavideojuegos-back\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|c:\\users\\dinok\\desktop\\universidad\\noveno cuatri\\desarrollo menapeiton\\tiendavideojuegos-back\\tiendavideojuegos-back\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|solutionrelative:tiendavideojuegos-back\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|c:\\users\\dinok\\desktop\\universidad\\noveno cuatri\\desarrollo menapeiton\\tiendavideojuegos-back\\tiendavideojuegos-back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|solutionrelative:tiendavideojuegos-back\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|c:\\users\\dinok\\desktop\\universidad\\noveno cuatri\\desarrollo menapeiton\\tiendavideojuegos-back\\tiendavideojuegos-back\\models\\tiendacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|solutionrelative:tiendavideojuegos-back\\models\\tiendacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|c:\\users\\dinok\\desktop\\universidad\\noveno cuatri\\desarrollo menapeiton\\tiendavideojuegos-back\\tiendavideojuegos-back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{89BC8125-9BD4-0472-2CD7-C370D386C8C6}|TiendaVideojuegos-Back\\TiendaVideojuegos-Back.csproj|solutionrelative:tiendavideojuegos-back\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 358,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TiendaVideojuegos-Back\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TiendaVideojuegos-Back\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-03T19:42:37.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Models\\Producto.cs",
+              "RelativeDocumentMoniker": "TiendaVideojuegos-Back\\Models\\Producto.cs",
+              "ToolTip": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Models\\Producto.cs",
+              "RelativeToolTip": "TiendaVideojuegos-Back\\Models\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T17:56:16.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "TiendaVideojuegos-Back\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "TiendaVideojuegos-Back\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAwAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T17:53:35.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Program.cs",
+              "RelativeDocumentMoniker": "TiendaVideojuegos-Back\\Program.cs",
+              "ToolTip": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Program.cs",
+              "RelativeToolTip": "TiendaVideojuegos-Back\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T16:23:11.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TiendaContext.cs",
+              "DocumentMoniker": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Models\\TiendaContext.cs",
+              "RelativeDocumentMoniker": "TiendaVideojuegos-Back\\Models\\TiendaContext.cs",
+              "ToolTip": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\Models\\TiendaContext.cs",
+              "RelativeToolTip": "TiendaVideojuegos-Back\\Models\\TiendaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-03T16:21:53.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\appsettings.json",
+              "RelativeDocumentMoniker": "TiendaVideojuegos-Back\\appsettings.json",
+              "ToolTip": "C:\\Users\\dinok\\Desktop\\UNIVERSIDAD\\Noveno Cuatri\\Desarrollo MenaPeiton\\TiendaVideojuegos-Back\\TiendaVideojuegos-Back\\appsettings.json",
+              "RelativeToolTip": "TiendaVideojuegos-Back\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-03T16:15:53.751Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

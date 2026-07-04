@@ -1,0 +1,42 @@
+
+<div style="background-color: #8ab4f8; padding: 20px; text-align: center; margin-bottom: 20px;">
+
+
+  <input type="text"
+         placeholder="Buscar videojuegos por nombre..."
+         [(ngModel)]="terminoBusqueda"
+         (input)="filtrarProductos()"
+         style="width: 50%; padding: 10px; border-radius: 20px; border: none; margin-bottom: 15px;">
+
+  <div>
+    <button (click)="filtrarPorCategoria('Todos')" style="margin: 0 5px;">Todos</button>
+    <button (click)="filtrarPorCategoria('Mundo Abierto')" style="margin: 0 5px;">Mundo Abierto</button>
+    <button (click)="filtrarPorCategoria('RPG')" style="margin: 0 5px;">RPG</button>
+    <button (click)="filtrarPorCategoria('Shooter')" style="margin: 0 5px;">Shooter</button>
+    <button (click)="filtrarPorCategoria('Competitivo')" style="margin: 0 5px;">Competitivo</button>
+  </div>
+</div>
+
+<div style="background-color: #fce8b2; padding: 20px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+
+  <div *ngIf="productosFiltrados.length === 0" style="text-align: center; width: 100%; margin-top: 50px;">
+    <h2>Ups... No encontramos juegos físicos aquí.</h2>
+    <p>Intenta con otra categoría o cambia tu búsqueda.</p>
+  </div>
+
+  <div *ngFor="let producto of productosFiltrados"
+       style="background: white; border: 2px solid black; padding: 15px; width: 250px; text-align: center;">
+
+    <img [src]="producto.imagen" [alt]="producto.nombre" style="width: 100%; height: auto; max-height: 200px; object-fit: cover;">
+
+    <h3 style="margin-bottom: 5px;">{{ producto.nombre }}</h3>
+
+    <span style="background-color: #ddd; padding: 3px 8px; border-radius: 10px; font-size: 12px; font-weight: bold;">
+       {{ producto.consola }}
+    </span>
+
+    <p style="font-size: 14px; margin-top: 10px;">{{ producto.descripcion }}</p>
+    <h2 style="color: green; margin-bottom: 0;">${{ producto.precio }}</h2>
+  </div>
+
+</div>
